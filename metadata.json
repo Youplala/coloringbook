@@ -1,0 +1,7 @@
+{
+  "name": "ColorMyTravels",
+  "description": "Transform your travel memories into a personalized, printable coloring book using AI. Upload your photos and watch them turn into beautiful black-and-white coloring pages with customizable details.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
